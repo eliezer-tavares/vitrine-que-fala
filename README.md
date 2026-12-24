@@ -1,5 +1,8 @@
 # Vitrine que Fala — Speaking Storefront
 
+![Vitrine que Fala — loja acessível onde os produtos falam suas descrições / Speaking Storefront — an accessible store where products speak their descriptions](docs/assets/vitrine-que-fala-banner.jpg)
+
+
 [![CI](https://github.com/eliezer-tavares/vitrine-que-fala/actions/workflows/ci.yml/badge.svg)](https://github.com/eliezer-tavares/vitrine-que-fala/actions/workflows/ci.yml)
 
 **Arquitetado por Eliezer Tavares de Oliveira** (architected by Eliezer Tavares de Oliveira)
