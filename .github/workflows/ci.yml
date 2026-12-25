@@ -18,12 +18,13 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: backend/go.mod
+          cache-dependency-path: backend/go.sum
       - name: gofmt check
         run: test -z "$(gofmt -l .)" || { gofmt -l .; exit 1; }
       - name: go vet
         run: go vet ./...
-      - name: go test (generates go.sum on first run)
-        run: go mod tidy && go test ./...
+      - name: go test
+        run: go test ./...
 
   ai-service:
     name: Python — ruff + pytest
