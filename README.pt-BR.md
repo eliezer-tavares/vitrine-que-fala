@@ -124,3 +124,18 @@ A vitrine tem como alvo o **WCAG 2.2 AA em todos os seis idiomas**. Varreduras a
 ## Licença
 
 [MIT](LICENSE) © Eliezer Tavares de Oliveira
+
+## Patrocínio
+
+Se este projeto ajuda você, considere apoiar o desenvolvimento:
+
+- GitHub Sponsors: https://github.com/sponsors/eliezer-tavares
+- Pix: pix@eliezertavaresdeoliveira.com
+
+
+## Sponsorship
+
+If this project helps you, consider supporting its development:
+
+- GitHub Sponsors: https://github.com/sponsors/eliezer-tavares
+- Pix: pix@eliezertavaresdeoliveira.com
